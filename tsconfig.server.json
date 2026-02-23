@@ -1,0 +1,9 @@
+{
+  "extends": "./src/tsconfig.json",
+  "include": [
+    "src/supabase/functions/server/**/*.ts",
+    "src/supabase/functions/server/**/*.tsx",
+    "src/types/**/*.d.ts"
+  ],
+  "exclude": []
+}
