@@ -1,0 +1,8 @@
+/* CONFIGURATION SUPABASE - MISE À JOUR */
+
+export const projectId = "wqrydcinciwmzjsmrdsn"
+export const publicAnonKey = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndxcnlkY2luY2l3bXpqc21yZHNuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjU3MDY5NzcsImV4cCI6MjA4MTI4Mjk3N30.ZCAGxSOEn39g-r3xSKjlyKhwuauELKj7w_T1InDZrwU"
+export const serviceRoleSecret = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndxcnlkY2luY2l3bXpqc21yZHNuIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc2NTcwNjk3NywiZXhwIjoyMDgxMjgyOTc3fQ.LbOXxqBZZv2KpMAmmdcmC01dR-tDMHLMNb5hSlQLKXA"
+export const legacyJwtSecret = "S0J3wmoy0wYeAukPYBTlV6C3BzBipmtozJxwi2Y6ZKqDkv7CVy5ffNZorz0o4MWFdDVRWau7YuoesV+5SSVpHA=="
+export const supabaseUrl = "https://wqrydcinciwmzjsmrdsn.supabase.co"
+export const supabaseAnonKey = publicAnonKey

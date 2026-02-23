@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="102" fill="#2563EB"/>
+  <g transform="translate(256, 256)">
+    <!-- Bouclier avec tête -->
+    <path d="M-102 -75 L0 -112 L102 -75 L102 16 Q102 75 0 102 Q-102 75 -102 16 Z" fill="white"/>
+    <!-- Visage -->
+    <circle cx="0" cy="-11" r="40" fill="#2563EB"/>
+    <!-- Sourire -->
+    <path d="M-27 16 Q0 37 27 16" stroke="white" stroke-width="13" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>
