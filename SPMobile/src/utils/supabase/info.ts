@@ -1,0 +1,8 @@
+/* CONFIGURATION SUPABASE - MISE À JOUR */
+
+export const projectId = "wowrkxewnegoyvofpdkv"
+export const publicAnonKey = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Indvd3JreGV3bmVnb3l2b2ZwZGt2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjM2NTEyNzksImV4cCI6MjA3OTIyNzI3OX0.4gxsn6eTVsov0tXKuACMDYZ6mle-GXOknKOIMdaH4x8"
+export const serviceRoleSecret = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Indvd3JreGV3bmVnb3l2b2ZwZGt2Iiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc2MzY1MTI3OSwiZXhwIjoyMDc5MjI3Mjc5fQ.tjSr5YgCsNtqvABhcpa9uzssK6yIb5NLFHaD3IB40g4"
+export const legacyJwtSecret = "S0J3wmoy0wYeAukPYBTlV6C3BzBipmBipmtozJxwi2Y6ZKqDkv7CVy5ffNZorz0o4MWFdDVRWau7YuoesV+5SSVpHA=="
+export const supabaseUrl = "https://wowrkxewnegoyvofpdkv.supabase.co"
+export const supabaseAnonKey = publicAnonKey
